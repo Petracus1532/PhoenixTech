@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="bg">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Phoenix Tech - Автоматизация за бизнеса. Спестете време. Увеличете приходите. Автоматизация която работи за вас 24/7.">
+    <meta name="keywords"
+        content="бизнес автоматизация, автоматизация България, онлайн резервации, фактуриране, социални медии">
+    <title>Phoenix Tech - Вашият Бизнес на Автопилот</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <img src="img/phoenix-logo.png" alt="Phoenix Tech Logo" class="logo-img">
+                <span class="logo-text">Phoenix Tech</span>
+            </div>
+
+            <div class="nav-menu" id="navMenu">
+                <a href="#hero" class="nav-link">Начало</a>
+                <a href="#solutions" class="nav-link">Решения</a>
+                <a href="#faq" class="nav-link">FAQ</a>
+                <a href="#contact" class="nav-link">Контакти</a>
+                <a href="#contact" class="btn btn-primary btn-nav">🚀 Безплатна Консултация</a>
+            </div>
+
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">🚀 Автоматизация за 2025</div>
+                <h1 class="hero-title">Вашият Бизнес на <span class="highlight-text">Автопилот</span></h1>
+                <p class="hero-subtitle">Спестете 10+ часа седмично с интелигентна автоматизация. Ние настройваме
+                    всичко, докато вие се фокусирате върху растежа.</p>
+
+                <div class="hero-cta">
+                    <a href="#contact" class="btn btn-primary btn-large">🚀 Заявете Консултация</a>
+                    <a href="#how-it-works" class="btn btn-secondary btn-large">Как Работи?</a>
+                </div>
+
+                <div class="hero-trust">
+                    <div class="trust-avatars">
+                        <span class="avatar">👨‍💼</span>
+                        <span class="avatar">👩‍⚕️</span>
+                        <span class="avatar">👨‍🔧</span>
+                    </div>
+                    <p class="trust-text">Изборът на 50+ български бизнеса</p>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="glass-card">
+                    <div class="card-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                    </div>
+                    <div class="card-body">
+                        <div class="flow-item">
+                            <span class="icon">📅</span>
+                            <div class="text">
+                                <strong>Нова Резервация</strong>
+                                <span>Клиентът записа час онлайн</span>
+                            </div>
+                            <span class="time">10:42</span>
+                        </div>
+                        <div class="flow-arrow">⬇️</div>
+                        <div class="flow-item">
+                            <span class="icon">💬</span>
+                            <div class="text">
+                                <strong>SMS Потвърждение</strong>
+                                <span>Изпратено автоматично</span>
+                            </div>
+                            <span class="status success">✓ Изпратено</span>
+                        </div>
+                        <div class="flow-arrow">⬇️</div>
+                        <div class="flow-item">
+                            <span class="icon">⏰</span>
+                            <div class="text">
+                                <strong>Напомняне</strong>
+                                <span>24ч преди срещата</span>
+                            </div>
+                            <span class="status pending">⏳ Чака</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section class="problem-section" id="problems">
+        <div class="container">
+            <h2 class="section-title">Познато ли ви звучи?</h2>
+            <p class="section-subtitle">Ежедневните проблеми на малкия бизнес</p>
+
+            <div class="problem-grid">
+                <div class="problem-card">
+                    <div class="problem-icon">😓</div>
+                    <h3 class="problem-title">Пропуснати Обаждания</h3>
+                    <p class="problem-description">Губите клиенти, защото сте заети с работа и не можете да вдигнете
+                        телефона навреме.</p>
+                </div>
+
+                <div class="problem-card">
+                    <div class="problem-icon">📝</div>
+                    <h3 class="problem-title">Ръчна Работа</h3>
+                    <p class="problem-description">Часове се губят в записване на часове, изпращане на напомняния и
+                        фактуриране.</p>
+                </div>
+
+                <div class="problem-card">
+                    <div class="problem-icon">❌</div>
+                    <h3 class="problem-title">Неявили се Клиенти</h3>
+                    <p class="problem-description">20% от резервациите се отменят в последния момент или просто не се
+                        явяват.</p>
+                </div>
+
+                <div class="problem-card">
+                    <div class="problem-icon">📊</div>
+                    <h3 class="problem-title">Липса на Данни</h3>
+                    <p class="problem-description">Не знаете кои маркетинг канали работят и къде да инвестирате
+                        бюджета си.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Section -->
+    <section class="solution-section" id="solutions">
+        <div class="container">
+            <h2 class="section-title white">Нашите Решения</h2>
+            <p class="section-subtitle white">Автоматизация която работи 24/7</p>
+
+            <div class="solution-grid">
+                <div class="solution-card">
+                    <div class="solution-icon">📅</div>
+                    <h3 class="solution-title">Онлайн Резервации</h3>
+                    <p class="solution-description">Интеграция с Calendly или Acuity. Клиентите записват часове сами,
+                        без да ви обаждат.</p>
+                    <div class="solution-feature">✨ Автоматични SMS напомняния</div>
+                </div>
+
+                <div class="solution-card">
+                    <div class="solution-icon">💳</div>
+                    <h3 class="solution-title">Автоматично Фактуриране</h3>
+                    <p class="solution-description">Свързваме ePay, Stripe или PayPal. Фактурите се генерират и
+                        изпращат автоматично.</p>
+                    <div class="solution-feature">✨ Интеграция с НАП</div>
+                </div>
+
+                <div class="solution-card">
+                    <div class="solution-icon">📧</div>
+                    <h3 class="solution-title">Email Маркетинг</h3>
+                    <p class="solution-description">Настройваме Mailchimp или HubSpot. Автоматични кампании за нови и
+                        съществуващи клиенти.</p>
+                    <div class="solution-feature">✨ Персонализирани оферти</div>
+                </div>
+
+                <div class="solution-card">
+                    <div class="solution-icon">📱</div>
+                    <h3 class="solution-title">Социални Медии</h3>
+                    <p class="solution-description">Автоматично публикуване във Facebook и Instagram. Планирайте
+                        съдържание
+                        за месец напред.</p>
+                    <div class="solution-feature">✨ AI генериране на текст</div>
+                </div>
+
+                <div class="solution-card">
+                    <div class="solution-icon">🤖</div>
+                    <h3 class="solution-title">AI Рецепционист</h3>
+                    <p class="solution-description">Чатбот който отговаря на въпроси, записва часове и препраща
+                        спешни случаи.</p>
+                    <div class="solution-feature">✨ Работи 24/7</div>
+                </div>
+
+                <div class="solution-card">
+                    <div class="solution-icon">⭐</div>
+                    <h3 class="solution-title">Review Booster</h3>
+                    <p class="solution-description">Автоматично искане за отзиви след всяка услуга. Повече 5-звездни
+                        ревюта в Google.</p>
+                    <div class="solution-feature">✨ +40% повече отзиви</div>
+                </div>
+            </div>
+
+            <div class="section-cta">
+                <a href="#contact" class="btn btn-white btn-large">Искам Безплатна Консултация</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Timeline -->
+    <section class="timeline-section" id="how-it-works">
+        <div class="container">
+            <h2 class="section-title">Как Работи?</h2>
+            <p class="section-subtitle">Прост 4-стъпков процес</p>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-number">1</div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">Откриване</h3>
+                        <p class="timeline-description">30-минутен разговор за вашия бизнес. Разбираме процесите и
+                            идентифицираме възможности за автоматизация.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-number">2</div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">Стратегия</h3>
+                        <p class="timeline-description">Създаваме персонализиран план. Приоритизираме решенията с
+                            най-голям ефект върху времето и приходите.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-number">3</div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">Изграждане</h3>
+                        <p class="timeline-description">Настройваме и интегрираме инструментите. Тестваме всичко
+                            преди да пуснем на живо.</p>
+                        <div class="timeline-note">⏱️ Обикновено 2-4 седмици</div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-number">4</div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">Обучение & Поддръжка</h3>
+                        <p class="timeline-description">Обучаваме екипа ви. Предлагаме текуща поддръжка и оптимизация
+                            на системите.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Use Cases -->
+    <section class="use-cases-section" id="use-cases">
+        <div class="container">
+            <div class="section-tag">ИНДУСТРИИ</div>
+            <h2 class="section-title">Решения за Всеки Бизнес</h2>
+
+            <div class="tabs-nav">
+                <button class="tab-btn active" data-tab="dental">🦷 Зъболекари</button>
+                <button class="tab-btn" data-tab="auto">🚗 Автосервизи</button>
+                <button class="tab-btn" data-tab="beauty">💅 Салони за красота</button>
+                <button class="tab-btn" data-tab="legal">⚖️ Адвокати</button>
+            </div>
+
+            <div class="tab-content active" id="dental">
+                <div class="use-case-layout">
+                    <div class="use-case-info">
+                        <h3>Зъболекарски Кабинет</h3>
+                        <p>Автоматизирайте записването на часове и намалете неявяванията с 80%.</p>
+                        <ul class="benefit-list">
+                            <li>✅ Онлайн календар за пациенти</li>
+                            <li>✅ SMS напомняния 24ч преди</li>
+                            <li>✅ Автоматично искане за отзиви</li>
+                            <li>✅ Интеграция с дентална софтуер</li>
+                        </ul>
+                    </div>
+                    <div class="mock-phone">
+                        <div class="message incoming">Здравейте! Искам да запиша час за преглед.</div>
+                        <div class="message outgoing">Разбира се! Имаме свободни часове утре в 10:00 и 14:00. Кой ви
+                            устройва?</div>
+                        <div class="message incoming">14:00 е перфектно!</div>
+                        <div class="message system">✓ Часът е записан. SMS потвърждение изпратено.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-content" id="auto">
+                <div class="use-case-layout">
+                    <div class="use-case-info">
+                        <h3>Автосервиз</h3>
+                        <p>Управлявайте поръчки, части и клиенти от едно място.</p>
+                        <ul class="benefit-list">
+                            <li>✅ Онлайн резервации за ремонт</li>
+                            <li>✅ Автоматични ценови оферти</li>
+                            <li>✅ SMS актуализации за статус</li>
+                            <li>✅ Дигитално фактуриране</li>
+                        </ul>
+                    </div>
+                    <div class="mock-phone">
+                        <div class="message incoming">Колко струва смяна на масло?</div>
+                        <div class="message outgoing">За вашия модел (VW Golf 2018): 120 лв с филтър. Искате ли да
+                            запишем час?</div>
+                        <div class="message incoming">Да, в петък следобед.</div>
+                        <div class="message system">✓ Записан час: Петък 15:00. Очакваме ви!</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-content" id="beauty">
+                <div class="use-case-layout">
+                    <div class="use-case-info">
+                        <h3>Салон за Красота</h3>
+                        <p>Запълнете календара и увеличете повторните визити.</p>
+                        <ul class="benefit-list">
+                            <li>✅ Онлайн резервации 24/7</li>
+                            <li>✅ Автоматични промоции за рожден ден</li>
+                            <li>✅ Програма за лоялност</li>
+                            <li>✅ Instagram интеграция</li>
+                        </ul>
+                    </div>
+                    <div class="mock-phone">
+                        <div class="message system">🎉 Честит рожден ден, Мария!</div>
+                        <div class="message outgoing">Подаряваме ви 20% отстъпка за маникюр този месец!</div>
+                        <div class="message incoming">Страхотно! Искам да запиша час за събота.</div>
+                        <div class="message system">✓ Записан час с отстъпка приложена.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-content" id="legal">
+                <div class="use-case-layout">
+                    <div class="use-case-info">
+                        <h3>Адвокатска Кантора</h3>
+                        <p>Професионален имидж с автоматизирано клиентско обслужване.</p>
+                        <ul class="benefit-list">
+                            <li>✅ Онлайн записване на консултации</li>
+                            <li>✅ Автоматични договори и документи</li>
+                            <li>✅ Сигурен портал за клиенти</li>
+                            <li>✅ Автоматично проследяване на срокове</li>
+                        </ul>
+                    </div>
+                    <div class="mock-phone">
+                        <div class="message incoming">Имам нужда от консултация за развод.</div>
+                        <div class="message outgoing">Разбирам. Първата консултация е 150 лв за 60 мин. Удобно ли ви е
+                            в понеделник?</div>
+                        <div class="message incoming">Да, в 10:00 сутринта.</div>
+                        <div class="message system">✓ Консултация записана. Договор изпратен на email.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Revenue Recovery Calculator -->
+    <section class="calculator-section" id="calculator">
+        <div class="container">
+            <h2 class="section-title">Калкулатор: Изгубени Приходи</h2>
+            <p class="section-subtitle">Вижте колко пари губите от неявили се клиенти</p>
+
+            <div class="calculator-container">
+                <div class="calculator-inputs">
+                    <div class="input-group">
+                        <label for="businessType">Вид Бизнес:</label>
+                        <input type="text" id="businessType" placeholder="Напр. Зъболекар, Автосервиз, Фризьор..."
+                            autocomplete="off">
+                        <small class="input-hint">Въведете вашата индустрия за автоматични препоръки</small>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="avgTicket">Средна Стойност на Услуга (лв):</label>
+                        <input type="number" id="avgTicket" value="100" min="0">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="monthlyAppointments">Месечни Резервации:</label>
+                        <input type="number" id="monthlyAppointments" value="100" min="0">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="noShowRate">Процент Неявили се (%):</label>
+                        <input type="number" id="noShowRate" value="15" min="0" max="100">
+                    </div>
+                </div>
+
+                <button class="btn btn-primary btn-large" id="calculateBtn">Изчисли Загубите</button>
+
+                <div class="calculator-results" id="results" style="display: none;">
+                    <div class="result-item">
+                        <div class="result-icon">💸</div>
+                        <div class="result-content">
+                            <div class="result-label">Годишни Загуби от Неявявания:</div>
+                            <div class="result-value" id="yearlyLoss">0 лв</div>
+                        </div>
+                    </div>
+
+                    <div class="result-item highlight">
+                        <div class="result-icon">✨</div>
+                        <div class="result-content">
+                            <div class="result-label">Възстановими Приходи (с автоматизация):</div>
+                            <div class="result-value" id="recoverableRevenue">0 лв</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="calculator-cta" id="calculatorCta" style="display: none;">
+                    <p class="cta-note">Готови да върнете тези пари обратно в бизнеса?</p>
+                    <a href="#contact" class="btn btn-primary">Заявете Безплатна Консултация</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Counter -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number" data-target="2500">0</div>
+                    <div class="stat-label">Часа Спестени</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="15000">0</div>
+                    <div class="stat-label">Автоматизирани Взаимодействия</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="98">0</div>
+                    <div class="stat-label">% Удовлетвореност</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials-section">
+        <div class="container">
+            <h2 class="section-title white">Какво Казват Клиентите</h2>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Преди губехме 3-4 часа дневно в отговаряне на обаждания и записване
+                        на часове. Сега всичко е автоматизирано и имаме време да се фокусираме върху пациентите."</p>
+                    <div class="testimonial-author">Д-р Иван Петров, Дентална Клиника</div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"SMS напомнянията намалиха неявяванията от 25% на 5%. Това са хиляди
+                        левове спестени приходи всяка година!"</p>
+                    <div class="testimonial-author">Мария Георгиева, Салон "Красота"</div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Автоматичното фактуриране ни спести безброй часове. Всичко се случва
+                        само и клиентите получават фактурите си веднага."</p>
+                    <div class="testimonial-author">Георги Димитров, Автосервиз "Мотор"</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-section" id="faq">
+        <div class="container">
+            <h2 class="section-title">Често Задавани Въпроси</h2>
+
+            <div class="faq-container">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Колко струва автоматизацията?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Цените варират в зависимост от сложността. Прости решения (онлайн резервации + SMS)
+                            започват от 500 лв еднократно + 50 лв/месец. Комплексни системи могат да достигнат 2000-3000
+                            лв. Първата консултация е безплатна и ще ви дадем точна оферта.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Колко време отнема внедряването?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Обикновено 2-4 седмици от първата среща до пускане на живо. Прости интеграции могат да бъдат
+                            готови за 1 седмица, докато по-сложни проекти изискват месец.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Трябва ли да имам технически познания?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Не! Ние настройваме всичко и ви обучаваме как да използвате системите. Интерфейсите са
+                            интуитивни и лесни за употреба.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Какво се случва ако нещо се счупи?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Предлагаме месечна поддръжка (от 50 лв/месец) която включва мониторинг, бързи корекции и
+                            техническа помощ. При спешни случаи отговаряме в рамките на 24 часа.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Работите ли с малки бизнеси?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Да! Специализираме се в малки и средни бизнеси (1-20 служители). Решенията ни са създадени да
+                            бъдат достъпни и ефективни за локални компании.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Мога ли да отменя услугата по всяко време?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Да. Няма дългосрочни договори. Месечната поддръжка може да бъде отменена с 30 дни
+                            предизвестие. Инструментите остават ваши и ще продължат да работят.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Интегрирате ли се със съществуващи системи?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Да! Работим с повечето популярни платформи: WordPress, Shopify, WooCommerce, различни CRM
+                            системи, счетоводен софтуер и др. Ако използвате специфичен софтуер, ще проверим
+                            съвместимостта.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <h2 class="section-title white large">Готови да Автоматизирате?</h2>
+            <p class="section-subtitle white">Започнете с безплатна 30-минутна консултация</p>
+
+            <form class="contact-form" id="contactForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Име *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Телефон *</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="businessTypeForm">Вид Бизнес</label>
+                    <select id="businessTypeForm" name="businessType">
+                        <option value="">Изберете...</option>
+                        <option value="dental">Зъболекарска Клиника</option>
+                        <option value="auto">Автосервиз</option>
+                        <option value="beauty">Салон за Красота</option>
+                        <option value="legal">Адвокатска Кантора</option>
+                        <option value="medical">Медицински Кабинет</option>
+                        <option value="restaurant">Ресторант/Кафе</option>
+                        <option value="other">Друго</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Съобщение (по избор)</label>
+                    <textarea id="message" name="message" rows="4"
+                        placeholder="Разкажете ни за вашия бизнес и какво искате да автоматизирате..."></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-white btn-large btn-block">Изпрати Заявка</button>
+
+                <p class="form-note">Ще се свържем с вас до 24 часа</p>
+            </form>
+
+            <div class="contact-success" id="contactSuccess" style="display: none;">
+                <div class="success-icon">✅</div>
+                <h3>Благодарим за заявката!</h3>
+                <p>Ще се свържем с вас в рамките на 24 часа.</p>
+            </div>
+
+            <div class="contact-alternatives">
+                <p class="alt-text">Или се свържете директно:</p>
+                <div class="contact-methods">
+                    <a href="tel:+359887061998" class="contact-method">
+                        <span class="method-icon">📞</span>
+                        <span class="method-text">+359 88 706 1998</span>
+                    </a>
+                    <a href="mailto:info@phoenixtech.bg" class="contact-method">
+                        <span class="method-icon">📧</span>
+                        <span class="method-text">info@phoenixtech.bg</span>
+                    </a>
+                    <a href="https://t.me/phoenixtech_bg" class="contact-method" target="_blank">
+                        <span class="method-icon">💬</span>
+                        <span class="method-text">@phoenixtech_bg</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-column">
+                <div class="footer-logo">
+                    <img src="img/phoenix-logo.png" alt="Phoenix Tech" class="logo-img">
+                    <span class="logo-text">Phoenix Tech</span>
+                </div>
+                <p class="footer-tagline">Вашият бизнес на автопилот</p>
+            </div>
+
+            <div class="footer-column">
+                <h4 class="footer-title">Бързи Връзки</h4>
+                <ul class="footer-links">
+                    <li><a href="#solutions">Решения</a></li>
+                    <li><a href="#how-it-works">Как Работи</a></li>
+                    <li><a href="#calculator">Калкулатор</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4 class="footer-title">Контакти</h4>
+                <ul class="footer-contact">
+                    <li>📍 Стара Загора, България</li>
+                    <li>📞 +359 88 706 1998</li>
+                    <li>📧 info@phoenixtech.bg</li>
+                    <li>💬 Telegram: @phoenixtech_bg</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2025 Phoenix Tech. Всички права запазени.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
